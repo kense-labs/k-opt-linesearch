@@ -1,6 +1,6 @@
 # k-opt-linesearch
 
-K1679 · 步长选择 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1679 · 步长选择 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 回溯 Armijo 充分下降条件步长搜索器，校验下降方向 g*p < 0 并保证接受步长满足 f(x+a*p) <= f(x)+c1*a*g*p。
 
@@ -11,7 +11,7 @@ K1679 · 步长选择 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_linesearch;`：
 
 ```sh
-k add kense-labs/k-opt-linesearch --version "^0.1.0"
+k add kense-labs/k-opt-linesearch --version "^0.1.1"
 k lock
 k audit
 ```
