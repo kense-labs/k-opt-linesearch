@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_linesearch_core;
 
 import std;
 
