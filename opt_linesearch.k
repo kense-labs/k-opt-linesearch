@@ -11,7 +11,7 @@ struct LineStep {
     f_new:      f64  = 0.0,
 }
 
-fn linesearch_diagnostic(rc: i64) -> const u8[:] {
+inline fn linesearch_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid line-search parameters"; }
     if rc == 2 { return "direction is not a descent direction"; }
@@ -19,7 +19,7 @@ fn linesearch_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // Backtracking Armijo on f(x) = 0.5 * curv * x^2
-fn step_length(curv: f64, x: f64, p: f64, alpha0: f64, c1: f64, rho: f64, max_bt: i64) -> LineStep {
+inline fn step_length(curv: f64, x: f64, p: f64, alpha0: f64, c1: f64, rho: f64, max_bt: i64) -> LineStep {
     if curv <= 0.0 || alpha0 <= 0.0 || c1 <= 0.0 || c1 >= 1.0 || rho <= 0.0 || rho >= 1.0 || max_bt < 1 {
         return LineStep { ok: false, rc: 1, .. };
     }
